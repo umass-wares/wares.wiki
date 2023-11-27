@@ -1,7 +1,7 @@
 Welcome to the wares wiki!
 
 
-# Steps to Calibrate ADC5G cards.
+# Steps to Calibrate ADC5G cards using a noise source.
 
 Load or make sure bof file is loaded in the roach 'adc5g_tim_aleks_test_2015_Oct_14_1208.bof.gz'
    This bof file is just a snapshot block to get raw data without any other operation.
